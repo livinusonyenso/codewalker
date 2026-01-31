@@ -19,7 +19,7 @@ const ResponsiveNavbar = () => {
         {/* Logo */}
         <div className="text-green-600 font-bold text-2xl">
           <Link to="/" onClick={closeMenu}>
-            SkillLift
+            CODEwalker
           </Link>
         </div>
 
@@ -56,49 +56,13 @@ const ResponsiveNavbar = () => {
               Mentor
             </Link>
           </li>
-          <li className="py-2 md:py-0 hover:text-green-800">
+          {/* <li className="py-2 md:py-0 hover:text-green-800">
             <Link to="/peergroup" onClick={closeMenu}>
               Peer Group
             </Link>
-          </li>
+          </li> */}
       
-          <li className="py-2 md:py-0 hover:text-green-800">
-            <Link to="/courses" onClick={closeMenu}>
-              Courses
-            </Link>
-          </li>
-          {!auth.token ? (
-            <li className="py-2 md:py-0 hover:text-green-800">
-              <Link to="/register" onClick={closeMenu}>
-                Register
-              </Link>
-            </li>
-          ) : (
-            <li className="py-2 md:py-0 hover:text-green-800">
-              <Link to="/projects" onClick={closeMenu}>
-                Projects
-              </Link>
-            </li>
-          )}
-          {!auth.token ? (
-            <li className="py-2 md:py-0 hover:text-green-800">
-              <Link to="/signin" onClick={closeMenu}>
-                Sign In
-              </Link>
-            </li>
-          ) : (
-            <li className="py-2 md:py-0 hover:text-green-800">
-              <button
-                onClick={() => {
-                  logout(); // Call logout from AuthContext
-                  closeMenu(); // Close the menu on logout
-                }}
-                className="bg-transparent border-none cursor-pointer text-green-600 hover:text-green-800"
-              >
-                Logout
-              </button>
-            </li>
-          )}
+         
         </ul>
       </div>
     </nav>

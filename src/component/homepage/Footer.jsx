@@ -1,6 +1,6 @@
 // Footer.js
 import React from 'react';
-import { FaFacebook, FaTwitter, FaInstagram } from 'react-icons/fa';
+import { FaTwitter, FaInstagram, FaLinkedin, FaDiscord } from 'react-icons/fa';
 
 const Footer = () => {
   return (
@@ -9,34 +9,37 @@ const Footer = () => {
         
         {/* Company Info & Social Links */}
         <div className="flex flex-col items-center md:items-start space-y-4">
-          <h2 className="text-lg font-semibold">SkillLift</h2>
-          <p className="text-gray-400">Helping students excel through interactive learning.</p>
+          <h2 className="text-lg font-semibold">CODEwalker</h2>
+          <p className="text-gray-400">Build Systems. Escape Chaos. Run Without You.</p>
           <div className="flex space-x-4 mt-4">
-            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors">
-              <FaFacebook size={24} />
-            </a>
-            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors">
+            <a href="https://x.com/_CODEwalker" target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-green-400 transition-colors">
               <FaTwitter size={24} />
             </a>
             <a href="#" className="text-gray-400 hover:text-green-400 transition-colors">
+              <FaLinkedin size={24} />
+            </a>
+            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors">
               <FaInstagram size={24} />
+            </a>
+            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors">
+              <FaDiscord size={24} />
             </a>
           </div>
         </div>
 
         {/* Contact Information */}
         <div className="text-center md:text-left">
-          <h3 className="text-lg font-semibold">Contact Us</h3>
-          <p className="text-gray-400 mt-2">Email: support@skilllift.com</p>
-          <p className="text-gray-400">Phone: +2348139422159</p>
+          <h3 className="text-lg font-semibold">Connect With Us</h3>
+          <p className="text-gray-400 mt-2">Twitter: @_CODEwalker</p>
+          <p className="text-gray-400">Gumroad: codewalker.gumroad.com</p>
         </div>
 
         {/* Links */}
         <div className="text-center md:text-left">
           <h3 className="text-lg font-semibold">Quick Links</h3>
           <ul className="text-gray-400 mt-2 space-y-2">
-            <li><a href="#" className="hover:text-green-400 transition-colors">Privacy Policy</a></li>
-            <li><a href="#" className="hover:text-green-400 transition-colors">Terms of Service</a></li>
+            <li><a href="/courses" className="hover:text-green-400 transition-colors">Our Programs</a></li>
+            <li><a href="https://codewalker.gumroad.com" target="_blank" rel="noopener noreferrer" className="hover:text-green-400 transition-colors">Gumroad Store</a></li>
           </ul>
         </div>
 
@@ -44,7 +47,7 @@ const Footer = () => {
         <div className="w-full md:w-auto">
           <h3 className="text-lg font-semibold text-center md:text-left">Newsletter</h3>
           <p className="text-gray-400 mt-2 text-center md:text-left">
-            Stay updated with our latest courses and offers.
+            Get insights on tech careers and business systems.
           </p>
           <form className="mt-4 flex items-center">
             <input
@@ -61,7 +64,7 @@ const Footer = () => {
 
       {/* Divider & Copyright */}
       <div className="border-t border-gray-700 mt-8 pt-4 text-center text-gray-500 text-sm">
-        &copy; {new Date().getFullYear()} SkillLift. All rights reserved.
+        &copy; {new Date().getFullYear()} CODEwalker. All rights reserved.
       </div>
     </footer>
   );

@@ -1,12 +1,12 @@
 import React, { useState, useEffect } from 'react';
 
 const messages = [
-  "Pursue your dreams with passion and determination.",
-  "Overcome every challenge that stands in your way.",
-  "Believe in your potential to make a difference.",
-  "Take the first step, and keep moving forward.",
-  "You have the power to shape your future.",
-  "Success is within reach—stay focused and resilient.",
+  "Build systems that work while you sleep.",
+  "Your dream tech career is closer than you think.",
+  "Escape the chaos. Embrace freedom.",
+  "The best investment is in yourself.",
+  "From overwhelmed to optimized in 90 days.",
+  "Join a community that grows together.",
 ];
 
 function Typewriter() {

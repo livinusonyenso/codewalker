@@ -1,66 +1,68 @@
-// components/CourseCategories.js
+// components/WhyChooseUs.js
 import React from 'react';
 
-const categories = [
+const reasons = [
   {
-    name: 'Technology',
-    description: 'Explore courses on coding, AI, data science, and more.',
-    iconUrl: 'https://i.ytimg.com/vi/BU0HuZLGSuU/maxresdefault.jpg',
+    name: 'Proven Roadmaps',
+    description: 'Step-by-step systems designed to get you results, not just information.',
+    iconUrl: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
     bgColor: 'bg-blue-100',
     hoverColor: 'bg-blue-200'
   },
   {
-    name: 'Business',
-    description: 'Learn about finance, marketing, and entrepreneurship.',
-    iconUrl: 'https://images.unsplash.com/photo-1531482615713-2afd69097998?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    name: 'Real-World Experience',
+    description: 'Learn from someone who has walked the path and built successful systems.',
+    iconUrl: 'https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
     bgColor: 'bg-green-100',
     hoverColor: 'bg-green-200'
   },
   {
-    name: 'Art & Design',
-    description: 'Courses on graphic design, photography, and more.',
-    iconUrl: 'https://plus.unsplash.com/premium_photo-1664910106248-14a406867f03?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D',
+    name: 'Community Support',
+    description: 'Join a network of ambitious individuals committed to growth and success.',
+    iconUrl: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
     bgColor: 'bg-pink-100',
     hoverColor: 'bg-pink-200'
   },
   {
-    name: 'Science',
-    description: 'Dive into physics, chemistry, biology, and more.',
-    iconUrl: 'https://i.ytimg.com/vi/0x5mf8BUJZY/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-DoACuAiKAgwIABABGCwgVyh_MA8=&rs=AOn4CLDIA0H0cYU4ULH4Zu5Tp1E_6u3CXgs',
+    name: 'Actionable Content',
+    description: 'No fluff—just practical strategies you can implement immediately.',
+    iconUrl: 'https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
     bgColor: 'bg-purple-100',
     hoverColor: 'bg-purple-200'
   },
-  // Add more categories as needed
 ];
 
-const CourseCategories = () => {
+const WhyChooseUs = () => {
   return (
     <section className="px-6 py-12 bg-gray-100">
       <div className="container mx-auto">
-        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-8">
-          Categories of Courses
+        <h2 className="text-3xl md:text-4xl font-bold text-gray-900 text-center mb-4">
+          Why Choose CODEwalker
         </h2>
+        <p className="text-gray-600 text-center mb-8 max-w-2xl mx-auto">
+          We don't just teach—we transform. Here's what sets us apart.
+        </p>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
-          {categories.map((category, index) => (
+          {reasons.map((reason, index) => (
             <div
               key={index}
-              className={`${category.bgColor} p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer hover:${category.hoverColor} `}
+              className={`${reason.bgColor} p-6 rounded-lg shadow-lg transform hover:scale-105 transition-transform duration-300 ease-in-out cursor-pointer hover:${reason.hoverColor} `}
             >
               {/* Icon */}
               <div className="flex items-center justify-center w-16 h-16 rounded-full bg-white mb-4 mx-auto overflow-hidden">
                 <img
-                  src={category.iconUrl}
-                  alt={`${category.name} icon`}
+                  src={reason.iconUrl}
+                  alt={`${reason.name} icon`}
                   className="w-full h-full object-cover"
                 />
               </div>
-              {/* Category Name */}
+              {/* Reason Name */}
               <h3 className="text-xl font-semibold text-center text-gray-800 mb-2">
-                {category.name}
+                {reason.name}
               </h3>
               {/* Description */}
               <p className="text-gray-600 text-center text-sm">
-                {category.description}
+                {reason.description}
               </p>
             </div>
           ))}
@@ -70,4 +72,4 @@ const CourseCategories = () => {
   );
 };
 
-export default CourseCategories;
+export default WhyChooseUs;

@@ -1,19 +1,17 @@
 // components/HeroSection.js
 import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom'; // For routing
-import useAuth from '../../hooks/useAuth'; // Your custom authentication hook
 
 const images = [
-  'https://schoolscompass.com.ng/blog/wp-content/uploads/2020/02/jarspok.jpg',
-  'https://www.projectelimu.org/img/IMG_0020DL.jpg',
-  'https://vitalentum.net/upload/007/u728/b/6/african-children-using-laptop-computers-in-school-photo-photos-big.webp',
-  'https://ruralafricafacts.wordpress.com/wp-content/uploads/2015/07/dsc_0460.jpg',
-  'https://www.robertharding.com/watermark.php?type=preview&im=RM/RH/HORIZONTAL/797-1466'
+  'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80',
+  'https://images.unsplash.com/photo-1531482615713-2afd69097998?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80',
+  'https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80',
+  'https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80',
+  'https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'
 ];
 
 const HeroSection = () => {
   const [currentImage, setCurrentImage] = useState(0);
-  const { login } = useAuth(); // Assuming this tells you if the user is logged in
   const navigate = useNavigate();
 
   useEffect(() => {
@@ -24,13 +22,9 @@ const HeroSection = () => {
     return () => clearInterval(interval);
   }, []);
 
-  // Handle the button click
+  // Handle the button click - navigate to courses section
   const handleGetStarted = () => {
-    if (login) {
-      navigate('/dashboard'); // Redirect to dashboard if logged in
-    } else {
-      navigate('/login'); // Redirect to login if not logged in
-    }
+    navigate('/courses');
   };
 
   return (
@@ -47,14 +41,14 @@ const HeroSection = () => {
       {/* Hero Content */}
       <div className="relative z-10 flex flex-col items-center justify-center h-full text-center text-white px-4">
         <h1 className="text-4xl md:text-6xl font-bold leading-tight tracking-wide text-white drop-shadow-lg">
-          Empowering the Next Generation through Technology & Learning
+          Build Systems. Escape Chaos. Run Without You.
         </h1>
-        <p className="mt-4 text-lg md:text-xl text-gray-200 max-w-lg mx-auto drop-shadow-lg">
-          Discover courses, mentorship, and resources tailored to inspire and accelerate your learning journey—with access to local language instructors who provide personalized, culturally relevant guidance.
+        <p className="mt-4 text-lg md:text-xl text-gray-200 max-w-2xl mx-auto drop-shadow-lg">
+          Whether you're breaking into tech or scaling your business, CODEwalker gives you the roadmap, resources, and community to achieve freedom—on your terms.
         </p>
 
         <button
-          onClick={handleGetStarted} // Attach the click handler
+          onClick={handleGetStarted}
           className="mt-8 px-6 py-3 bg-green-500 text-white text-lg font-semibold rounded-full shadow-md hover:bg-green-600 transition duration-300 ease-in-out"
         >
           Get Started
